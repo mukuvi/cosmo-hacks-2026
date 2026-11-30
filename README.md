@@ -14,5 +14,5 @@ Setup only. Feature work will be added during the event build window.
 
 ## Links
 
-Devpost: https://devpost.com/hackathons/cosmo-hacks-2026
+Devpost: https://cosmohacks.devpost.com/
 Website: https://cosmohacks.com/
